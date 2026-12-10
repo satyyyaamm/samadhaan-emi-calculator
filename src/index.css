@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-background: #ffffff;
+  --color-foreground: #1f4990;
+  --color-card: #ffffff;
+  --color-muted: #3e66b0;
+  --color-border: #d6e1f2;
+  --color-primary: #1f4990;
+  --color-primary-hover: #183972;
+  --color-on-primary: #ffffff;
+  --color-accent: #64c38e;
+  --color-interest: #64c38e;
+  --color-danger: #b91c1c;
+  --color-ring: #1f4990;
+  --color-track: #e7eef8;
+}
+
+@layer base {
+  html {
+    height: 100%;
+    color-scheme: light;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100%;
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  samadhaan-emi-calculator {
+    display: block;
+    min-height: 100%;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+
+  .sr-only:focus-visible {
+    outline: none;
+  }
+
+  [data-result]:focus {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
