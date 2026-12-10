@@ -4,7 +4,11 @@ Reducing-balance loan EMI calculator for Samadhaan Credit Consultancy Pvt. Ltd. 
 
 This is an illustration, not a loan offer or financial advice.
 
-## Run
+## Try it
+
+https://satyyyaamm.github.io/samadhaan-emi-calculator/
+
+## Run locally
 
 ```bash
 npm install
